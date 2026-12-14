@@ -40,11 +40,11 @@ The older shell scripts `test_all.sh` and `test_improvements.sh` are historical 
 
 ## Versioning and releases
 
-The project follows Semantic Versioning (`MAJOR.MINOR.PATCH`). The first planned public version is `0.1.0`; it is not a published release until a Git tag and GitHub Release are created. See [CHANGELOG.md](CHANGELOG.md) for release notes.
+The project follows Semantic Versioning (`MAJOR.MINOR.PATCH`). The first intended public release is `0.1.0`, after maintainer review and merge to `main`. **No release or version tag has been published yet.** See [CHANGELOG.md](CHANGELOG.md) for the release notes and status.
 
 ## Adoption and project status
 
-Public evidence of independent users, downstream integrations, or deployments has not yet been documented. See [ADOPTION.md](ADOPTION.md). Do not treat repository activity or simulated trading output as proof of real-world adoption or profitability.
+The public repository currently has a small early-stage footprint. A dated snapshot of stars, forks, watchers, issues, and release status is recorded in [ADOPTION.md](ADOPTION.md). These metrics do not establish active users or downstream adoption; no independent deployments or user evidence are currently documented.
 
 This is a personal project under development. Historical maintenance notes do not imply that every component is currently maintained, production-ready, or continuously monitored. Check the commit history, issues, CI runs, and releases for current status.
 
