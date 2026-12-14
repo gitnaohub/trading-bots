@@ -10,28 +10,20 @@ Thank you for considering a contribution.
 
 ## Bug reports
 
-Include:
-- The affected script and the commit or version you used.
-- Your Python version and operating system.
-- The exact steps needed to reproduce the problem.
-- Expected behaviour and actual behaviour.
-- Relevant redacted error output.
-- Whether the issue occurs with paper trading, mocked data, or an external live service.
+Include the affected script, commit or version, Python version, operating system, reproduction steps, expected and actual behaviour, and relevant redacted error output. State whether the issue occurs with mocked data, paper trading, or a live external service.
 
 ## Pull requests
 
-- Explain the problem and why the change is needed.
-- Keep the diff as small and focused as practical.
-- Update documentation when setup, configuration, or behaviour changes.
-- Add or update tests when the repository has an appropriate test structure.
-- State exactly what you ran to verify the change; do not claim tests passed if they were not run.
+- Explain the problem and keep the diff focused.
+- Update documentation when setup or behaviour changes.
+- Add tests for changed behaviour where practical.
+- Run `python -m pytest -q` and report the result accurately.
+- Do not claim full integration coverage when only unit tests were run.
 - Never include secrets, private datasets, generated logs, or personal information.
 
 ## Trading and exchange safety
 
-- Prefer paper trading for development and verification.
-- Do not enable live orders as part of a change without clearly documenting the behaviour and risks.
-- Do not claim profitability from a small or incomplete sample. Any performance claim should state the period, sample size, fees, slippage assumptions, and whether results are simulated or live.
+Prefer paper trading for development. Do not enable live orders as part of a change without clearly documenting the behaviour and risks. Do not claim profitability from a small or incomplete sample. Any performance claim must state the period, sample size, fees, slippage assumptions, and whether results are simulated or live.
 
 ## Maintainer review
 
