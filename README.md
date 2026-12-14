@@ -92,4 +92,4 @@ This is a personal project under development when its maintainer is currently wo
 
 ## License
 
-No license is currently declared in this repository. Until the maintainer chooses and adds a license, do not assume that the code is available for reuse, redistribution, or modification under an open-source license.
+This project is licensed under the [MIT License](LICENSE).
